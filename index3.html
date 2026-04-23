@@ -1,0 +1,161 @@
+<!Doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+
+
+    <style>
+                bordy{
+                    margin: 0ch;
+                    font-family:Arial, Helvetica, sans-serif;
+                 }
+            .navbar{
+                display: flex;
+                justify-content: center;
+                align-items:center;
+                background:#0110af;
+                padding: 10px 30px;
+                gap: 20px;
+                 }
+             .logo img{
+                 width: 50px;
+                 height: 50px;
+                 border-radius: 50px;
+                 object-fit: cover;
+                 border: 2px solid white;
+             }
+             .menu{
+                 list-style: none;
+                 display: flex;
+                 gap:20px;
+             }
+             .menu a{
+                    text-decoration:none;
+                    color: aliceblue;
+                    font-size: 30px;
+                     }
+                     .menu a:hover{
+                    color:rgb(81, 255, 80)
+                }
+                    /* Sa se pati hero a css */
+
+                .hero{
+                    height:100vh;
+                    background-image: url("https://apprendre-la-programmation.net/images/debutant-programmation.jpg");
+                    background-size: cover;
+                    background-position: center;
+                    background-repeat: no-repeat;
+                    background-attachment:fixed;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                }
+
+                    .Emates{
+                        color: #a2ea07;
+                        font-size: 20px;
+
+                    }
+                .content{
+                    text-align: center;
+                    color: #f4f4f4;
+                    background-color: rgba(0, 0, 0, 0.5);
+                    padding: 20px;
+                    border-radius: 10px;
+
+                }
+                .hero span{
+                        color:#a2ea07;
+                }  
+
+                .Services h2{
+                    text-align: center;
+                    color: #0110af;
+
+                }
+                .cards{
+                    display: flex;
+                    justify-content: center;
+                    align-items: stretch;
+                    gap: 30px;
+                    flex-wrap: wrap;
+                }
+
+                .card{
+                    width: 250px;
+                    text-align: center;
+                    border-color: 1px solid #ccc;
+                    border-radius: 15px;
+                    padding: 15px;
+                    background: #0110af;
+                    
+                }
+
+                .card img{
+                    width: 100%;
+                    border-radius: 10px;
+
+                }
+            
+       </style>
+    </head>
+<body>
+            <nav class="navbar">
+                <div class="logo">
+                    <img src="data:image/png;base64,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">
+                </div>
+
+                <div class="menu">
+                    <li><a hrf="#"> Akey</a></li>
+                    <li><a hrf="#">Kou</a></li>
+                    <li><a hrf="#">Sou nou</a></li>
+                    <li><a hrf="#">Kontak</a></li>
+                </div>
+            </nav>
+                   
+                <section class="hero">
+                    <div class="content">  
+                        <h1>
+                            Byenvini nan <span>paj mwen an</span>
+                        </h1>
+                        <p>Map aprann nan <span class="Emates">Power Academie</span></p>
+                        
+                        <input type="submit" value="Kontakte nou" >
+                </section>
+                
+                <section class="Services">
+                    <h2>Sa nou ofri yo</h2>
+
+                    <div class="cards">
+                        <div class="card">
+                                <img src="EMAD PLUS Imp.png" alt="logo ED">
+                                <h3>Enpresyon</h3>
+                                <p>Vini pran sevis ou ak fasilite pou w pa regret!</p>
+                        </div>
+
+                        <div class="card">
+                                <img src="EMAD PLUS Imp.png" alt="logo ED">
+                                <h3>Kopi</h3>
+                                <p>Vini pran sevis ou ak fasilite pou w pa regret!</p>
+                        </div>
+
+                        <div class="card">
+                                <img src="EMAD PLUS Imp.png" alt="logo ED">
+                                <h3>Tretman teks</h3>
+                                <p>Vini pran sevis ou ak fasilite pou w pa regret!</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+</body>
+
+<footer>
+        
+</footer>
+
+</html>
